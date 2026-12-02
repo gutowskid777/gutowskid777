@@ -1,6 +1,6 @@
 # Hi, I'm Dylan Gutowski 👋
 
-Cornell Dyson '29 (Sophomore), focused on **finance, crypto, and AI**, building agents and products at the intersection of business and AI workflow automation, and most of it is live. Also building and shipping with [Armada](https://armada.build).
+Cornell Dyson '29 (Sophomore), building agents and products in finance, crypto and AI, at the intersection of business and AI workflow automation, and most of it is live. Also building and shipping with [Armada](https://armada.build).
 
 Everything I've shipped, with demos: [dylangutowski.com](https://dylangutowski.com)
 
